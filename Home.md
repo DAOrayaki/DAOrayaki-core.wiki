@@ -1,1 +1,1 @@
-Welcome to the DAOrayaki-core wiki!
+欢迎进入DAOrayaki的wiki页面，社区内容正在完善中，欢迎大家加入DAOrayaki，为DAOrayaki做贡献。
